@@ -319,7 +319,7 @@ function Footer() {
   return (
     <footer className="border-t border-ink-700/60 py-4">
       <p className="text-center font-mono text-[11px] text-zinc-600">
-        Inspired by joelibaceta/video-to-ascii · built for the browser
+        Made by Shubham Pandey
       </p>
     </footer>
   );
